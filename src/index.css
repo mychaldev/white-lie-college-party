@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Space+Grotesk:wght@400;500;600;700&family=Permanent+Marker&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-marker: "Permanent Marker", cursive;
+  --font-hand: "Caveat", cursive;
+}
+
+@layer utilities {
+  .neon-glow-pink {
+    text-shadow: 0 0 5px rgba(236, 72, 153, 0.5), 0 0 15px rgba(236, 72, 153, 0.7);
+  }
+  .neon-border-pink {
+    box-shadow: 0 0 10px rgba(236, 72, 153, 0.4), inset 0 0 10px rgba(236, 72, 153, 0.2);
+  }
+  .neon-pulse {
+    animation: pulse-glow 2s infinite alternate;
+  }
+  .grid-pattern {
+    background-image: linear-gradient(rgba(244, 63, 94, 0.05) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(244, 63, 94, 0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}
+
+@keyframes pulse-glow {
+  0% {
+    text-shadow: 0 0 5px rgba(236, 72, 153, 0.5), 0 0 10px rgba(236, 72, 153, 0.5);
+    opacity: 0.95;
+  }
+  100% {
+    text-shadow: 0 0 12px rgba(236, 72, 153, 0.9), 0 0 25px rgba(236, 72, 153, 0.8), 0 0 40px rgba(236, 72, 153, 0.6);
+    opacity: 1;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ec4899;
+}
+

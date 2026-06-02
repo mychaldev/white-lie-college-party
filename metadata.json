@@ -1,0 +1,8 @@
+{
+  "name": "White Lies Party College Tour",
+  "description": "The ultimate hub for the fall college tour, featuring a countdown timer, mock ticket booking with FOMO alerts, white lie T-shirt customizer, live guest list wall, and dynamic tour updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
